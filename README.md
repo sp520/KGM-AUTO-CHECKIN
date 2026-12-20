@@ -1,4 +1,7 @@
 # 酷狗概念版签到
+
+![首页](imgs/video.png)
+
 【对齐上游 KuGouMusicApi v1.6.2】
 
 自动领取 `酷狗概念VIP`，每天领取总计 `两天酷狗概念VIP`
@@ -6,6 +9,7 @@
 支持两种部署方式：
 
 - **Docker 部署（推荐）**：部署到自己的服务器 / NAS，内置定时调度 + **WebUI 控制台**（扫码登录 / 手机号登录 / 一键签到 / 账号管理），无需 GitHub Actions（见下方 [Docker 部署](#docker-部署)）
+- **Cloudflare 部署**：部署至cloudflare worker，详见 [CF-KG-CHECKIN](https://github.com/qfmc7040/CF-KG-CHECKIN)仓库
 - **GitHub Actions 部署**：Fork 本仓库白嫖 Actions，每天定时签到（见下方折叠的部署教程）
 
 登录后即可使用，目前提供二维码登录(推荐)和手机号登录(一个手机号绑定多个账号无法登录，见 [多账号登录问题](https://github.com/MakcRe/KuGouMusicApi/issues/51))
@@ -54,6 +58,8 @@ $${\color{red}避免将PAT秘钥复制于Windows记事本中，可能存在的�
 ## Docker 部署
 
 在任意一台服务器 / NAS（能访问外网即可）上用 Docker 常驻运行，容器内置定时调度，**每天北京时间 01:10 自动签到**，不依赖 GitHub Actions 与 GitHub Secret。
+
+#### ⭐ Docker部署视频教程：[点击跳转](https://www.bilibili.com/video/BV1U41qzEELD/) ⭐
 
 ### 1. 获取代码
 
